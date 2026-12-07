@@ -7,6 +7,7 @@ var namespaceFluid =
     [ "Badge", "structFluid_1_1Badge.html", "structFluid_1_1Badge" ],
     [ "Button", "structFluid_1_1Button.html", "structFluid_1_1Button" ],
     [ "ButtonGroup", "structFluid_1_1ButtonGroup.html", "structFluid_1_1ButtonGroup" ],
+    [ "Card", "structFluid_1_1Card.html", "structFluid_1_1Card" ],
     [ "CheckBox", "structFluid_1_1CheckBox.html", "structFluid_1_1CheckBox" ],
     [ "ColorDarkTokens", "structFluid_1_1ColorDarkTokens.html", null ],
     [ "ColorLightTokens", "structFluid_1_1ColorLightTokens.html", null ],

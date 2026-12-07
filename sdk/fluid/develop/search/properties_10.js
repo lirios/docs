@@ -55,13 +55,14 @@ var searchData=
   ['trailingiconsizelarge_52',['trailingIconSizeLarge',['../structFluid_1_1SplitButton.html#ab9bf08dcf91721597d950f4c322391c2',1,'Fluid::SplitButton']]],
   ['trailingiconsizemedium_53',['trailingIconSizeMedium',['../structFluid_1_1SplitButton.html#a9945b53ed44709887eebee248283d09d',1,'Fluid::SplitButton']]],
   ['trailingiconsizesmall_54',['trailingIconSizeSmall',['../structFluid_1_1SplitButton.html#a841bb68daef43f2bc248f170121fc1f1',1,'Fluid::SplitButton']]],
-  ['trailingselectedstatelayeropacity_55',['trailingSelectedStateLayerOpacity',['../structFluid_1_1SplitButton.html#aafe20937871c6adf164e752a33dc8c1b',1,'Fluid::SplitButton']]],
-  ['trailingspace_56',['trailingspace',['../structFluid_1_1Fab.html#a76f61fd9d376d67652e6c505d8260729',1,'Fluid::Fab::trailingSpace'],['../structFluid_1_1ListItem.html#aa23192df7cd1e321f1773c09279fb1ab',1,'Fluid::ListItem::trailingSpace'],['../structFluid_1_1AppBar.html#a93f827910abcefd64ecddc400b25bd2e',1,'Fluid::AppBar::trailingSpace']]],
-  ['trailingspaceextralarge_57',['trailingSpaceExtraLarge',['../structFluid_1_1Button.html#a18b6d5e09e8101aa5dfb7e180c3a2fa2',1,'Fluid::Button']]],
-  ['trailingspaceextrasmall_58',['trailingSpaceExtraSmall',['../structFluid_1_1Button.html#a8983ac79c2d285d897fa83796ebb5046',1,'Fluid::Button']]],
-  ['trailingspacelarge_59',['trailingSpaceLarge',['../structFluid_1_1Button.html#a754650e7c9cfb882b00881982952228a',1,'Fluid::Button']]],
-  ['trailingspacemedium_60',['trailingSpaceMedium',['../structFluid_1_1Button.html#a99cb7211d7331cfccc64d87e5bbb2148',1,'Fluid::Button']]],
-  ['trailingspacesmall_61',['trailingSpaceSmall',['../structFluid_1_1Button.html#ac41a7afbb3f07f9a1eecc769c36253bb',1,'Fluid::Button']]],
-  ['twolinecontainerheight_62',['twoLineContainerHeight',['../structFluid_1_1ListItem.html#a6b26866de9a81ffa9298a72092c074ac',1,'Fluid::ListItem']]],
-  ['typescale_63',['typescale',['../classFluid_1_1Tokens.html#a82d825cb3ec3041cf0e0e7c7f7ac5494',1,'Fluid::Tokens']]]
+  ['trailingpadding_55',['trailingPadding',['../structFluid_1_1Card.html#a691807e1401f488497770512db3d23ae',1,'Fluid::Card']]],
+  ['trailingselectedstatelayeropacity_56',['trailingSelectedStateLayerOpacity',['../structFluid_1_1SplitButton.html#aafe20937871c6adf164e752a33dc8c1b',1,'Fluid::SplitButton']]],
+  ['trailingspace_57',['trailingspace',['../structFluid_1_1Fab.html#a76f61fd9d376d67652e6c505d8260729',1,'Fluid::Fab::trailingSpace'],['../structFluid_1_1ListItem.html#aa23192df7cd1e321f1773c09279fb1ab',1,'Fluid::ListItem::trailingSpace'],['../structFluid_1_1AppBar.html#a93f827910abcefd64ecddc400b25bd2e',1,'Fluid::AppBar::trailingSpace']]],
+  ['trailingspaceextralarge_58',['trailingSpaceExtraLarge',['../structFluid_1_1Button.html#a18b6d5e09e8101aa5dfb7e180c3a2fa2',1,'Fluid::Button']]],
+  ['trailingspaceextrasmall_59',['trailingSpaceExtraSmall',['../structFluid_1_1Button.html#a8983ac79c2d285d897fa83796ebb5046',1,'Fluid::Button']]],
+  ['trailingspacelarge_60',['trailingSpaceLarge',['../structFluid_1_1Button.html#a754650e7c9cfb882b00881982952228a',1,'Fluid::Button']]],
+  ['trailingspacemedium_61',['trailingSpaceMedium',['../structFluid_1_1Button.html#a99cb7211d7331cfccc64d87e5bbb2148',1,'Fluid::Button']]],
+  ['trailingspacesmall_62',['trailingSpaceSmall',['../structFluid_1_1Button.html#ac41a7afbb3f07f9a1eecc769c36253bb',1,'Fluid::Button']]],
+  ['twolinecontainerheight_63',['twoLineContainerHeight',['../structFluid_1_1ListItem.html#a6b26866de9a81ffa9298a72092c074ac',1,'Fluid::ListItem']]],
+  ['typescale_64',['typescale',['../classFluid_1_1Tokens.html#a82d825cb3ec3041cf0e0e7c7f7ac5494',1,'Fluid::Tokens']]]
 ];

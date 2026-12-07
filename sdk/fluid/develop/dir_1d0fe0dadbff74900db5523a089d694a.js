@@ -8,6 +8,8 @@ var dir_1d0fe0dadbff74900db5523a089d694a =
     [ "BadgeOverlay.qml", "BadgeOverlay_8qml.html", "BadgeOverlay_8qml" ],
     [ "Button.qml", "Button_8qml.html", "Button_8qml" ],
     [ "ButtonGroup.qml", "ButtonGroup_8qml.html", "ButtonGroup_8qml" ],
+    [ "Card.qml", "Card_8qml.html", "Card_8qml" ],
+    [ "CardDelegate.qml", "CardDelegate_8qml.html", "CardDelegate_8qml" ],
     [ "CheckBox.qml", "CheckBox_8qml.html", "CheckBox_8qml" ],
     [ "CheckIndicator.qml", "CheckIndicator_8qml.html", "CheckIndicator_8qml" ],
     [ "Divider.qml", "Divider_8qml.html", "Divider_8qml" ],

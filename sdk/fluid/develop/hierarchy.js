@@ -33,6 +33,10 @@ var hierarchy =
       [ "SegmentedButton", "classSegmentedButton.html", null ]
     ] ],
     [ "Fluid::ButtonGroup", "structFluid_1_1ButtonGroup.html", null ],
+    [ "Fluid::Card", "structFluid_1_1Card.html", null ],
+    [ "P::CardDelegateBase", null, [
+      [ "CardDelegate", "classCardDelegate.html", null ]
+    ] ],
     [ "Fluid::CheckBox", "structFluid_1_1CheckBox.html", null ],
     [ "T::CheckBox", null, [
       [ "CheckBox", "classCheckBox.html", null ]
@@ -120,6 +124,7 @@ var hierarchy =
     [ "Fluid::NavigationRail", "structFluid_1_1NavigationRail.html", null ],
     [ "Fluid::PaletteTokens", "structFluid_1_1PaletteTokens.html", null ],
     [ "T::Pane", null, [
+      [ "Card", "classCard.html", null ],
       [ "FabMenu", "classFabMenu.html", null ]
     ] ],
     [ "QObject", null, [

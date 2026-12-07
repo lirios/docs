@@ -68,23 +68,24 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "Action_8qml.html",
-"classFluidStyle.html#a7ef5f7db2a294d8db18406ded70fc493",
-"classFluid_1_1SceneGraph_1_1ElevationShader.html#aa3b47957267fcda2c33091cdf0621130",
-"classFluid_1_1TypeScale.html#a7e01b76d672694e5052cd35505da779e",
-"functions_func_w.html",
-"structFluid_1_1AppBar.html#a466f09cab61b1d1492bf2d7699fea4d4",
-"structFluid_1_1Button.html#a3e784e914c067577e2a95325f933b47c",
-"structFluid_1_1CheckBox.html#a98304c0eb68b0ea3465ab897858e88db",
-"structFluid_1_1Fab.html#a59371e689a223bf65aad0943df072b85",
-"structFluid_1_1IconButton.html#a326b90c9341e98344889553b5d60c36b",
-"structFluid_1_1ListItem.html#a577b2883f111da5006361e0c5c36094d",
-"structFluid_1_1Menu.html#a925377cda6f430edcfbdefb7bd987a80",
-"structFluid_1_1MotionSpringValue.html",
-"structFluid_1_1SceneGraph_1_1ShadowParams.html",
-"structFluid_1_1Slider.html#a17f5c1247e0223984e9b3e48a8ce2718",
-"structFluid_1_1SplitButton.html#a391b580639b9609d9d4219c5ca96a495",
-"structFluid_1_1Switch.html#a78a7bd5e65a9a7de6b01b6f3820785af",
-"structFluid_1_1ToolTip.html#a2f104840ca627cc90669756a3eb79ae1"
+"classFluidStyle.html#a693d6bfae1c8cba4882b2c35258a921c",
+"classFluid_1_1SceneGraph_1_1ElevationNode.html#a9e0e4b96df2681e7f43877684d6c46b0",
+"classFluid_1_1TypeScale.html#a430c2ddad2bae43f894a763b66c46a4d",
+"functions_func_g.html",
+"structFluid_1_1AppBar.html#a37dbd1881f730bbabcbbf12b7a3a086f",
+"structFluid_1_1Button.html#a332f23d66b17f5f3ae6fd017bf80188f",
+"structFluid_1_1Card.html#a16cec111765175a84ab4936761e6cd35",
+"structFluid_1_1Divider.html#a184a861fcac80bc165c7238f4067dfc6",
+"structFluid_1_1Fab.html#adc54b1173a9e7587f882cf96fbe6e7e2",
+"structFluid_1_1IconButton.html#a6cf9e371a603e4efd57bc31fd42b7bff",
+"structFluid_1_1ListItem.html#af094ae5262cc72575c792ac0a2a1bae4",
+"structFluid_1_1Menu.html#ae8ee308bb906b4b8f2088972341fe40e",
+"structFluid_1_1NavigationRail.html#a3c7af1cc0c6939f6eb5dc444a425eb09",
+"structFluid_1_1SegmentedButton.html#aaf8c07038b512d756e5a6d101b0eb9d7",
+"structFluid_1_1Slider.html#a8a30571844c709f43588556dbb0525dc",
+"structFluid_1_1SplitButton.html#a819a68636e10428528728d29977144b9",
+"structFluid_1_1Tab.html#a0e231ef48b15525a466589dcedf8d65a",
+"structFluid_1_1ToolTip.html#ad73c4b5a7a873672810658b7219d5b74"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';
