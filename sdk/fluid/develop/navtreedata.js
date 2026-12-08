@@ -80,12 +80,12 @@ var NAVTREEINDEX =
 "structFluid_1_1IconButton.html#a6cf9e371a603e4efd57bc31fd42b7bff",
 "structFluid_1_1ListItem.html#af094ae5262cc72575c792ac0a2a1bae4",
 "structFluid_1_1Menu.html#ae8ee308bb906b4b8f2088972341fe40e",
-"structFluid_1_1NavigationRail.html#a3c7af1cc0c6939f6eb5dc444a425eb09",
-"structFluid_1_1SegmentedButton.html#aaf8c07038b512d756e5a6d101b0eb9d7",
-"structFluid_1_1Slider.html#a8a30571844c709f43588556dbb0525dc",
-"structFluid_1_1SplitButton.html#a819a68636e10428528728d29977144b9",
-"structFluid_1_1Tab.html#a0e231ef48b15525a466589dcedf8d65a",
-"structFluid_1_1ToolTip.html#ad73c4b5a7a873672810658b7219d5b74"
+"structFluid_1_1NavigationRail.html#a04a790e8f4d62eefafede487a57011bf",
+"structFluid_1_1SegmentedButton.html#a0039e88af7b0d54dc8e68a034467f124",
+"structFluid_1_1Slider.html#a4fcfe1bcb77e148bc78537868797cd18",
+"structFluid_1_1SplitButton.html#a6a7b36613c58c9f121787512a85b96ea",
+"structFluid_1_1Switch.html#ab521332f3c22222f6b6283ad36ba3291",
+"structFluid_1_1ToolTip.html#a75bba5eee21e330ef08e5345cea0a334"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';

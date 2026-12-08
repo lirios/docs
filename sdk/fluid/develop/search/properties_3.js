@@ -38,5 +38,5 @@ var searchData=
   ['dividerheight_35',['dividerHeight',['../structFluid_1_1Tab.html#a1d8c9aab90203390dbc327fea63b4064',1,'Fluid::Tab']]],
   ['draggedcontainerelevation_36',['draggedContainerElevation',['../structFluid_1_1ListItem.html#a0371d5f67c78c01809aa5df8fb3dc6e7',1,'Fluid::ListItem']]],
   ['draggedstatelayeropacity_37',['draggedstatelayeropacity',['../structFluid_1_1ListItem.html#a52cf20e0295ddd5460681d2ce1f3a971',1,'Fluid::ListItem::draggedStateLayerOpacity'],['../structFluid_1_1StateTokens.html#a46ba982ffe62e41ad3b9836dd02bfb03',1,'Fluid::StateTokens::draggedStateLayerOpacity']]],
-  ['duration_38',['duration',['../structFluid_1_1MotionTokens.html#a77e9b4b0b0434fbcbbe485770f3dde36',1,'Fluid::MotionTokens']]]
+  ['duration_38',['duration',['../structFluid_1_1MotionAnimationValue.html#aaeb03c7e46753dc380f533aaa96460ab',1,'Fluid::MotionAnimationValue::duration'],['../structFluid_1_1MotionTokens.html#a77e9b4b0b0434fbcbbe485770f3dde36',1,'Fluid::MotionTokens::duration']]]
 ];

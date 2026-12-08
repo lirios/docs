@@ -23,6 +23,8 @@ var namespaceFluid =
     [ "ListItem", "structFluid_1_1ListItem.html", "structFluid_1_1ListItem" ],
     [ "MeasurementTokens", "structFluid_1_1MeasurementTokens.html", "structFluid_1_1MeasurementTokens" ],
     [ "Menu", "structFluid_1_1Menu.html", "structFluid_1_1Menu" ],
+    [ "MotionAnimationTokens", "structFluid_1_1MotionAnimationTokens.html", "structFluid_1_1MotionAnimationTokens" ],
+    [ "MotionAnimationValue", "structFluid_1_1MotionAnimationValue.html", "structFluid_1_1MotionAnimationValue" ],
     [ "MotionDurationTokens", "structFluid_1_1MotionDurationTokens.html", "structFluid_1_1MotionDurationTokens" ],
     [ "MotionEasingTokens", "structFluid_1_1MotionEasingTokens.html", "structFluid_1_1MotionEasingTokens" ],
     [ "MotionEasingValue", "structFluid_1_1MotionEasingValue.html", "structFluid_1_1MotionEasingValue" ],

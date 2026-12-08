@@ -29,9 +29,10 @@ var searchData=
   ['ambientblurradius_26',['AmbientBlurRadius',['../namespaceFluid_1_1Skia.html#a66df4a4001d65f50b7ea0095608d78f5',1,'Fluid::Skia']]],
   ['ambientrecipalpha_27',['AmbientRecipAlpha',['../namespaceFluid_1_1Skia.html#acbe066b71f070f12a3ca00fb5685c017',1,'Fluid::Skia']]],
   ['anchorspacing_28',['anchorSpacing',['../structFluid_1_1ToolTip.html#aee2e0aafe58de533b9eb0c8112088b67',1,'Fluid::ToolTip']]],
-  ['appbar_29',['appBar',['../classFluid_1_1Tokens.html#a1851da8ce709cb9dee53591cb5c33d73',1,'Fluid::Tokens']]],
-  ['areas_30',['areas',['../classInputRegion.html#a65d2da3fe41c020f4d190b3161d10829',1,'InputRegion']]],
-  ['attachedparentchange_31',['attachedParentChange',['../classFluidStyle.html#aac32f89c24d7585f3ffb3bed5405ef81',1,'FluidStyle']]],
-  ['attachedtooltip_32',['AttachedToolTip',['../classFluid_1_1AttachedToolTip.html#a792020a7966733b6686303548e5a9fee',1,'Fluid::AttachedToolTip']]],
-  ['avatarsize_33',['avatarSize',['../structFluid_1_1AppBar.html#ab175827e855ea5ba753c1b8a80fa17d7',1,'Fluid::AppBar']]]
+  ['animation_29',['animation',['../structFluid_1_1MotionTokens.html#ad7d125fb5cd5100eba1a7c10dab17652',1,'Fluid::MotionTokens']]],
+  ['appbar_30',['appBar',['../classFluid_1_1Tokens.html#a1851da8ce709cb9dee53591cb5c33d73',1,'Fluid::Tokens']]],
+  ['areas_31',['areas',['../classInputRegion.html#a65d2da3fe41c020f4d190b3161d10829',1,'InputRegion']]],
+  ['attachedparentchange_32',['attachedParentChange',['../classFluidStyle.html#aac32f89c24d7585f3ffb3bed5405ef81',1,'FluidStyle']]],
+  ['attachedtooltip_33',['AttachedToolTip',['../classFluid_1_1AttachedToolTip.html#a792020a7966733b6686303548e5a9fee',1,'Fluid::AttachedToolTip']]],
+  ['avatarsize_34',['avatarSize',['../structFluid_1_1AppBar.html#ab175827e855ea5ba753c1b8a80fa17d7',1,'Fluid::AppBar']]]
 ];

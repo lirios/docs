@@ -7,10 +7,12 @@ var searchData=
   ['menuitem_4',['MenuItem',['../classMenuItem.html',1,'']]],
   ['menusectionlabel_5',['MenuSectionLabel',['../classMenuSectionLabel.html',1,'']]],
   ['modalnavigationrail_6',['ModalNavigationRail',['../classModalNavigationRail.html',1,'']]],
-  ['motiondurationtokens_7',['MotionDurationTokens',['../structFluid_1_1MotionDurationTokens.html',1,'Fluid']]],
-  ['motioneasingtokens_8',['MotionEasingTokens',['../structFluid_1_1MotionEasingTokens.html',1,'Fluid']]],
-  ['motioneasingvalue_9',['MotionEasingValue',['../structFluid_1_1MotionEasingValue.html',1,'Fluid']]],
-  ['motionspringtokens_10',['MotionSpringTokens',['../structFluid_1_1MotionSpringTokens.html',1,'Fluid']]],
-  ['motionspringvalue_11',['MotionSpringValue',['../structFluid_1_1MotionSpringValue.html',1,'Fluid']]],
-  ['motiontokens_12',['MotionTokens',['../structFluid_1_1MotionTokens.html',1,'Fluid']]]
+  ['motionanimationtokens_7',['MotionAnimationTokens',['../structFluid_1_1MotionAnimationTokens.html',1,'Fluid']]],
+  ['motionanimationvalue_8',['MotionAnimationValue',['../structFluid_1_1MotionAnimationValue.html',1,'Fluid']]],
+  ['motiondurationtokens_9',['MotionDurationTokens',['../structFluid_1_1MotionDurationTokens.html',1,'Fluid']]],
+  ['motioneasingtokens_10',['MotionEasingTokens',['../structFluid_1_1MotionEasingTokens.html',1,'Fluid']]],
+  ['motioneasingvalue_11',['MotionEasingValue',['../structFluid_1_1MotionEasingValue.html',1,'Fluid']]],
+  ['motionspringtokens_12',['MotionSpringTokens',['../structFluid_1_1MotionSpringTokens.html',1,'Fluid']]],
+  ['motionspringvalue_13',['MotionSpringValue',['../structFluid_1_1MotionSpringValue.html',1,'Fluid']]],
+  ['motiontokens_14',['MotionTokens',['../structFluid_1_1MotionTokens.html',1,'Fluid']]]
 ];

@@ -101,8 +101,101 @@ $(document).ready(function(){initNavTree('motiontokens_8cpp_source.html',''); in
 <a href="motiontokens_8cpp.html">Go to the documentation of this file.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="comment">// SPDX-FileCopyrightText: 2026 Pier Luigi Fiorini &lt;pierluigi.fiorini@gmail.com&gt;</span></div>
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="comment">// SPDX-License-Identifier: MPL-2.0</span></div>
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="motiontokens_8h.html">motiontokens.h</a>&quot;</span></div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;cmath&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &quot;<a class="code" href="motiontokens_8h.html">motiontokens.h</a>&quot;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceFluid.html">Fluid</a> {</div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span> </div>
+<div class="foldopen" id="foldopen00010" data-start="{" data-end="}">
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno"><a class="line" href="structFluid_1_1MotionAnimationTokens.html#ace1f11c2c6986fb0374cba48be7bcab4">   10</a></span><a class="code hl_struct" href="structFluid_1_1MotionAnimationValue.html">MotionAnimationValue</a> <a class="code hl_property" href="structFluid_1_1MotionAnimationTokens.html#aeb6abc0a8a5608c91cb784258ecb37a1">MotionAnimationTokens::expressiveDefaultSpatial</a>()<span class="keyword"> const</span></div>
+<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span><span class="keyword"></span>{</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span>    <span class="keywordflow">return</span> { 400, { 0.38, 1.21, 0.22, 1.00, 1.0, 1.0 } };</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span>}</div>
+</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="foldopen" id="foldopen00015" data-start="{" data-end="}">
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="structFluid_1_1MotionAnimationTokens.html#a63783236b16e0443354a1626b8c1ffe3">   15</a></span><a class="code hl_struct" href="structFluid_1_1MotionAnimationValue.html">MotionAnimationValue</a> <a class="code hl_property" href="structFluid_1_1MotionAnimationTokens.html#a6e0bef4f3bdbf5a5df58a3a45b8d7ee6">MotionAnimationTokens::expressiveFastSpatial</a>()<span class="keyword"> const</span></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword"></span>{</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span>    <span class="keywordflow">return</span> { 350, { 0.42, 1.67, 0.21, 0.90, 1.0, 1.0 } };</div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>}</div>
+</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span> </div>
+<div class="foldopen" id="foldopen00020" data-start="{" data-end="}">
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="structFluid_1_1MotionAnimationTokens.html#ac528712307e6220e96d7b1aaa61870b1">   20</a></span><a class="code hl_struct" href="structFluid_1_1MotionAnimationValue.html">MotionAnimationValue</a> <a class="code hl_property" href="structFluid_1_1MotionAnimationTokens.html#ad007bb29ca332618eb77023210a5479e">MotionAnimationTokens::expressiveFastEffects</a>()<span class="keyword"> const</span></div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword"></span>{</div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span>    <span class="keywordflow">return</span> { 150, { 0.31, 0.94, 0.34, 1.00, 1.0, 1.0 } };</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>}</div>
+</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
+<div class="foldopen" id="foldopen00025" data-start="{" data-end="}">
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="structFluid_1_1MotionAnimationTokens.html#af59856bb54366b1892c09e91b0afa83a">   25</a></span><a class="code hl_struct" href="structFluid_1_1MotionAnimationValue.html">MotionAnimationValue</a> <a class="code hl_property" href="structFluid_1_1MotionAnimationTokens.html#a226a9a642b4fb232902e9c1943899192">MotionAnimationTokens::expressiveSlowEffects</a>()<span class="keyword"> const</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="keyword"></span>{</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>    <span class="keywordflow">return</span> { 300, { 0.34, 0.88, 0.34, 1.00, 1.0, 1.0 } };</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>}</div>
+</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span> </div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span><span class="comment">// The spring is solved analytically and sampled into piecewise cubic Hermite curves.</span></div>
+<div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span><span class="comment">// Source: pinned AndroidX MotionScheme.kt and tokens/StandardMotionTokens.kt, VERSION v0_14_0.</span></div>
+<div class="foldopen" id="foldopen00032" data-start="{" data-end="}">
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno"><a class="line" href="structFluid_1_1MotionAnimationTokens.html#a1add6fe58978910f943eb569e6bf7277">   32</a></span><a class="code hl_struct" href="structFluid_1_1MotionAnimationValue.html">MotionAnimationValue</a> <a class="code hl_function" href="structFluid_1_1MotionAnimationTokens.html#a1add6fe58978910f943eb569e6bf7277">MotionAnimationTokens::fromSpring</a>(<span class="keyword">const</span> <a class="code hl_struct" href="structFluid_1_1MotionSpringValue.html">MotionSpringValue</a> &amp;spring)<span class="keyword"> const</span></div>
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno">   33</span><span class="keyword"></span>{</div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    <span class="keyword">const</span> qreal damping = spring.<a class="code hl_property" href="structFluid_1_1MotionSpringValue.html#a6397fabc5a7abb17a721e6173bfe7cf5">damping</a>;</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keywordflow">if</span> (damping &lt;= 0.0 || spring.<a class="code hl_property" href="structFluid_1_1MotionSpringValue.html#ae62d2a79850eebb6c93ce2b6fdfbffda">stiffness</a> &lt;= 0.0)</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>        <span class="keywordflow">return</span> { };</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keyword">const</span> qreal omega = std::sqrt(spring.<a class="code hl_property" href="structFluid_1_1MotionSpringValue.html#ae62d2a79850eebb6c93ce2b6fdfbffda">stiffness</a>);</div>
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    <span class="keyword">const</span> <span class="keywordtype">int</span> duration = <span class="keyword">static_cast&lt;</span><span class="keywordtype">int</span><span class="keyword">&gt;</span>(std::ceil(1000.0 * std::log(1000.0) / (damping * omega)));</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    <span class="keyword">const</span> qreal seconds = duration / 1000.0;</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    <span class="comment">// Damped angular frequency, zero when the spring does not oscillate</span></div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    <span class="keyword">const</span> qreal wd = damping &lt; 1.0 ? omega * std::sqrt(1.0 - damping * damping) : 0.0;</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span> </div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keyword">const</span> <span class="keyword">auto</span> value = [=](qreal t) {</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>        <span class="keywordflow">if</span> (damping &gt;= 1.0)</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>            <span class="keywordflow">return</span> 1.0 - (1.0 + omega * t) * std::exp(-omega * t);</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        <span class="keywordflow">return</span> 1.0</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>                - std::exp(-damping * omega * t)</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>                * (std::cos(wd * t) + damping * omega / wd * std::sin(wd * t));</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>    };</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    <span class="keyword">const</span> <span class="keyword">auto</span> slope = [=](qreal t) {</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>        <span class="keywordflow">if</span> (damping &gt;= 1.0)</div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span>            <span class="keywordflow">return</span> omega * omega * t * std::exp(-omega * t);</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span>        <span class="keywordflow">return</span> omega * omega / wd * std::exp(-damping * omega * t) * std::sin(wd * t);</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    };</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span> </div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span>    <span class="comment">// Qt&#39;s BezierEase allocates ten curve/interval slots and does not resize them</span></div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>    <span class="comment">// in init(). Keep the analytic approximation within that native capacity.</span></div>
+<div class="line"><a id="l00059" name="l00059"></a><span class="lineno">   59</span>    <span class="comment">// https://code.qt.io/cgit/qt/qtbase.git/tree/src/corelib/tools/qeasingcurve.cpp</span></div>
+<div class="line"><a id="l00060" name="l00060"></a><span class="lineno">   60</span>    <span class="keyword">constexpr</span> <span class="keywordtype">int</span> count = 10;</div>
+<div class="line"><a id="l00061" name="l00061"></a><span class="lineno">   61</span>    <span class="keyword">const</span> qreal interval = seconds / count;</div>
+<div class="line"><a id="l00062" name="l00062"></a><span class="lineno">   62</span>    <span class="keyword">const</span> qreal end = value(seconds);</div>
+<div class="line"><a id="l00063" name="l00063"></a><span class="lineno">   63</span> </div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    QList&lt;qreal&gt; curve;</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span>    curve.reserve(count * 6);</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span>    <span class="keywordflow">for</span> (<span class="keywordtype">int</span> i = 0; i &lt; count; ++i) {</div>
+<div class="line"><a id="l00067" name="l00067"></a><span class="lineno">   67</span>        <span class="keyword">const</span> qreal startT = seconds * i / count;</div>
+<div class="line"><a id="l00068" name="l00068"></a><span class="lineno">   68</span>        <span class="keyword">const</span> qreal endT = seconds * (i + 1) / count;</div>
+<div class="line"><a id="l00069" name="l00069"></a><span class="lineno">   69</span>        curve &lt;&lt; (i + 1.0 / 3.0) / count &lt;&lt; (value(startT) + slope(startT) * interval / 3.0) / end</div>
+<div class="line"><a id="l00070" name="l00070"></a><span class="lineno">   70</span>              &lt;&lt; (i + 2.0 / 3.0) / count &lt;&lt; (value(endT) - slope(endT) * interval / 3.0) / end</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno">   71</span>              &lt;&lt; <span class="keyword">static_cast&lt;</span>qreal<span class="keyword">&gt;</span>(i + 1) / count &lt;&lt; (i == count - 1 ? 1.0 : value(endT) / end);</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>    }</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span>    <span class="keywordflow">return</span> { duration, curve };</div>
+<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span>}</div>
+</div>
+<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span> </div>
+<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span>} <span class="comment">// namespace Fluid</span></div>
 <div class="ttc" id="amotiontokens_8h_html"><div class="ttname"><a href="motiontokens_8h.html">motiontokens.h</a></div></div>
+<div class="ttc" id="anamespaceFluid_html"><div class="ttname"><a href="namespaceFluid.html">Fluid</a></div><div class="ttdef"><b>Definition</b> <a href="enumregistration_8cpp_source.html#l00009">enumregistration.cpp:9</a></div></div>
+<div class="ttc" id="astructFluid_1_1MotionAnimationTokens_html_a1add6fe58978910f943eb569e6bf7277"><div class="ttname"><a href="structFluid_1_1MotionAnimationTokens.html#a1add6fe58978910f943eb569e6bf7277">Fluid::MotionAnimationTokens::fromSpring</a></div><div class="ttdeci">Q_INVOKABLE Fluid::MotionAnimationValue fromSpring(const Fluid::MotionSpringValue &amp;spring) const</div><div class="ttdef"><b>Definition</b> <a href="motiontokens_8cpp_source.html#l00032">motiontokens.cpp:32</a></div></div>
+<div class="ttc" id="astructFluid_1_1MotionAnimationTokens_html_a226a9a642b4fb232902e9c1943899192"><div class="ttname"><a href="structFluid_1_1MotionAnimationTokens.html#a226a9a642b4fb232902e9c1943899192">Fluid::MotionAnimationTokens::expressiveSlowEffects</a></div><div class="ttdeci">Fluid::MotionAnimationValue expressiveSlowEffects</div><div class="ttdef"><b>Definition</b> <a href="motiontokens_8h_source.html#l00353">motiontokens.h:354</a></div></div>
+<div class="ttc" id="astructFluid_1_1MotionAnimationTokens_html_a6e0bef4f3bdbf5a5df58a3a45b8d7ee6"><div class="ttname"><a href="structFluid_1_1MotionAnimationTokens.html#a6e0bef4f3bdbf5a5df58a3a45b8d7ee6">Fluid::MotionAnimationTokens::expressiveFastSpatial</a></div><div class="ttdeci">Fluid::MotionAnimationValue expressiveFastSpatial</div><div class="ttdef"><b>Definition</b> <a href="motiontokens_8h_source.html#l00349">motiontokens.h:350</a></div></div>
+<div class="ttc" id="astructFluid_1_1MotionAnimationTokens_html_ad007bb29ca332618eb77023210a5479e"><div class="ttname"><a href="structFluid_1_1MotionAnimationTokens.html#ad007bb29ca332618eb77023210a5479e">Fluid::MotionAnimationTokens::expressiveFastEffects</a></div><div class="ttdeci">Fluid::MotionAnimationValue expressiveFastEffects</div><div class="ttdef"><b>Definition</b> <a href="motiontokens_8h_source.html#l00351">motiontokens.h:352</a></div></div>
+<div class="ttc" id="astructFluid_1_1MotionAnimationTokens_html_aeb6abc0a8a5608c91cb784258ecb37a1"><div class="ttname"><a href="structFluid_1_1MotionAnimationTokens.html#aeb6abc0a8a5608c91cb784258ecb37a1">Fluid::MotionAnimationTokens::expressiveDefaultSpatial</a></div><div class="ttdeci">QML_ANONYMOUSFluid::MotionAnimationValue expressiveDefaultSpatial</div><div class="ttdef"><b>Definition</b> <a href="motiontokens_8h_source.html#l00347">motiontokens.h:348</a></div></div>
+<div class="ttc" id="astructFluid_1_1MotionAnimationValue_html"><div class="ttname"><a href="structFluid_1_1MotionAnimationValue.html">Fluid::MotionAnimationValue</a></div><div class="ttdoc">Duration and curve ready to be used with a Qt Quick animation.</div><div class="ttdef"><b>Definition</b> <a href="motiontokens_8h_source.html#l00310">motiontokens.h:311</a></div></div>
+<div class="ttc" id="astructFluid_1_1MotionSpringValue_html"><div class="ttname"><a href="structFluid_1_1MotionSpringValue.html">Fluid::MotionSpringValue</a></div><div class="ttdef"><b>Definition</b> <a href="motiontokens_8h_source.html#l00203">motiontokens.h:204</a></div></div>
+<div class="ttc" id="astructFluid_1_1MotionSpringValue_html_a6397fabc5a7abb17a721e6173bfe7cf5"><div class="ttname"><a href="structFluid_1_1MotionSpringValue.html#a6397fabc5a7abb17a721e6173bfe7cf5">Fluid::MotionSpringValue::damping</a></div><div class="ttdeci">QML_ANONYMOUSqreal damping</div><div class="ttdef"><b>Definition</b> <a href="motiontokens_8h_source.html#l00208">motiontokens.h:208</a></div></div>
+<div class="ttc" id="astructFluid_1_1MotionSpringValue_html_ae62d2a79850eebb6c93ce2b6fdfbffda"><div class="ttname"><a href="structFluid_1_1MotionSpringValue.html#ae62d2a79850eebb6c93ce2b6fdfbffda">Fluid::MotionSpringValue::stiffness</a></div><div class="ttdeci">qreal stiffness</div><div class="ttdef"><b>Definition</b> <a href="motiontokens_8h_source.html#l00209">motiontokens.h:209</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 <!-- start footer part -->

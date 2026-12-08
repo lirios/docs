@@ -115,6 +115,8 @@ var hierarchy =
     [ "T::MenuItem", null, [
       [ "MenuItem", "classMenuItem.html", null ]
     ] ],
+    [ "Fluid::MotionAnimationTokens", "structFluid_1_1MotionAnimationTokens.html", null ],
+    [ "Fluid::MotionAnimationValue", "structFluid_1_1MotionAnimationValue.html", null ],
     [ "Fluid::MotionDurationTokens", "structFluid_1_1MotionDurationTokens.html", null ],
     [ "Fluid::MotionEasingTokens", "structFluid_1_1MotionEasingTokens.html", null ],
     [ "Fluid::MotionEasingValue", "structFluid_1_1MotionEasingValue.html", null ],

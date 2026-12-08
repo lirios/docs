@@ -27,7 +27,8 @@ var searchData=
   ['activetrackleadingcornerradiusmedium_24',['activeTrackLeadingCornerRadiusMedium',['../structFluid_1_1Slider.html#afb514550e47929e99e96c6ea6f24095f',1,'Fluid::Slider']]],
   ['activetrackleadingcornerradiussmall_25',['activeTrackLeadingCornerRadiusSmall',['../structFluid_1_1Slider.html#a1b24aca610cbab6952bd9b6bca300a43',1,'Fluid::Slider']]],
   ['anchorspacing_26',['anchorSpacing',['../structFluid_1_1ToolTip.html#a809eb655460032a7ee9246cc7d9ba74d',1,'Fluid::ToolTip']]],
-  ['appbar_27',['appBar',['../classFluid_1_1Tokens.html#a402ccbb1cd524d778bfc0559da37947e',1,'Fluid::Tokens']]],
-  ['areas_28',['areas',['../classInputRegion.html#ac6e6171bb1e2a9a8d2606aa18ce0f632',1,'InputRegion']]],
-  ['avatarsize_29',['avatarSize',['../structFluid_1_1AppBar.html#a3d101272cc51cb9834ebc5a9d9d40616',1,'Fluid::AppBar']]]
+  ['animation_27',['animation',['../structFluid_1_1MotionTokens.html#a0a4d18b90284f18ae836a40fc84b74db',1,'Fluid::MotionTokens']]],
+  ['appbar_28',['appBar',['../classFluid_1_1Tokens.html#a402ccbb1cd524d778bfc0559da37947e',1,'Fluid::Tokens']]],
+  ['areas_29',['areas',['../classInputRegion.html#ac6e6171bb1e2a9a8d2606aa18ce0f632',1,'InputRegion']]],
+  ['avatarsize_30',['avatarSize',['../structFluid_1_1AppBar.html#a3d101272cc51cb9834ebc5a9d9d40616',1,'Fluid::AppBar']]]
 ];

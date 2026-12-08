@@ -8,7 +8,7 @@ var searchData=
   ['text_5',['text',['../classClipboard.html#a25c077ebdf704c0aedab69dd948b2876',1,'Clipboard::text()'],['../classFluid_1_1PlainToolTipAttached.html#a0cf82050a812e962dde721f33a099790',1,'Fluid::PlainToolTipAttached::text()']]],
   ['textchanged_6',['textchanged',['../classClipboard.html#a22366b773a42ae8ffa990baa9ce4f91d',1,'Clipboard::textChanged()'],['../classFluid_1_1PlainToolTipAttached.html#a1eec815f0739f70896e28f23a286f42c',1,'Fluid::PlainToolTipAttached::textChanged()']]],
   ['textfield_7',['textField',['../classFluid_1_1Tokens.html#afc739e3313fdace2912d88283b4ed52f',1,'Fluid::Tokens']]],
-  ['theme_8',['theme',['../classTheme.html#ac1dc66c7172de7af417d1dbe06d2f23d',1,'Theme::Theme()'],['../classFluidStyle.html#a1d1ccb80c426b1c9d543b2618d35e7c5',1,'FluidStyle::theme() const']]],
+  ['theme_8',['theme',['../classFluidStyle.html#a1d1ccb80c426b1c9d543b2618d35e7c5',1,'FluidStyle::theme()'],['../classTheme.html#ac1dc66c7172de7af417d1dbe06d2f23d',1,'Theme::Theme()']]],
   ['themechanged_9',['themeChanged',['../classFluidStyle.html#aba9e783a0da40588dfd67698152bdab0',1,'FluidStyle']]],
   ['thickness_10',['thickness',['../structFluid_1_1Divider.html#a184a861fcac80bc165c7238f4067dfc6',1,'Fluid::Divider']]],
   ['threelinecontainerheight_11',['threeLineContainerHeight',['../structFluid_1_1ListItem.html#ae8da67f87ed9f74c1e42380366c5a51c',1,'Fluid::ListItem']]],
