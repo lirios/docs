@@ -248,115 +248,122 @@ $(document).ready(function(){initNavTree('TextField_8qml_source.html',''); initR
 <div class="line"><a id="l00220" name="l00220"></a><span class="lineno">  220</span>        sourceComponent: decoration.backgroundComponent</div>
 <div class="line"><a id="l00221" name="l00221"></a><span class="lineno">  221</span>    }</div>
 <div class="line"><a id="l00222" name="l00222"></a><span class="lineno">  222</span> </div>
-<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>    P.FieldDecoration {</div>
-<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>        id: decoration</div>
-<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>        objectName: <span class="stringliteral">&quot;textFieldDecoration&quot;</span></div>
-<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>        anchors.fill: parent</div>
+<div class="line"><a id="l00223" name="l00223"></a><span class="lineno">  223</span>    FontMetrics {</div>
+<div class="line"><a id="l00224" name="l00224"></a><span class="lineno">  224</span>        id: inputFontMetrics</div>
+<div class="line"><a id="l00225" name="l00225"></a><span class="lineno">  225</span>        font: control.font</div>
+<div class="line"><a id="l00226" name="l00226"></a><span class="lineno">  226</span>    }</div>
 <div class="line"><a id="l00227" name="l00227"></a><span class="lineno">  227</span> </div>
-<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>        containerObjectName: <span class="stringliteral">&quot;textFieldContainer&quot;</span></div>
-<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>        activeIndicatorObjectName: <span class="stringliteral">&quot;textFieldActiveIndicator&quot;</span></div>
-<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span>        labelNotchObjectName: <span class="stringliteral">&quot;textFieldLabelNotch&quot;</span></div>
-<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>        labelObjectName: <span class="stringliteral">&quot;textFieldLabel&quot;</span></div>
-<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span>        placeholderObjectName: <span class="stringliteral">&quot;textFieldPlaceholder&quot;</span></div>
-<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>        prefixObjectName: <span class="stringliteral">&quot;textFieldPrefix&quot;</span></div>
-<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>        suffixObjectName: <span class="stringliteral">&quot;textFieldSuffix&quot;</span></div>
-<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span>        leadingSlotObjectName: <span class="stringliteral">&quot;textFieldLeadingSlot&quot;</span></div>
-<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span>        trailingSlotObjectName: <span class="stringliteral">&quot;textFieldTrailingSlot&quot;</span></div>
-<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span>        supportingObjectName: <span class="stringliteral">&quot;textFieldSupportingText&quot;</span></div>
-<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span>        errorObjectName: <span class="stringliteral">&quot;textFieldErrorText&quot;</span></div>
-<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span>        mirrored: control.mirrored</div>
-<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span>        outlined: control._outlinedField</div>
-<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span>        fieldFocused: control.activeFocus</div>
-<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>        fieldEnabled: control.enabled</div>
-<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>        error: control.error</div>
-<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>        containerTransitionsEnabled: true</div>
-<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>        labelTransitionsEnabled: true</div>
-<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>        indicatorTransitionsEnabled: control.enabled</div>
-<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>        applySlotDisabledOpacity: true</div>
-<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>        backgroundImplicitWidth: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.minimumWidth</div>
-<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span>        containerHeight: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.containerHeight</div>
-<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span>        horizontalPadding: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.horizontalPadding</div>
-<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>        contentVerticalPadding: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.contentVerticalPadding</div>
-<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>        supportingTextTopSpace: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.supportingTextTopSpace</div>
-<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>        supportingTextMinimumHeight: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.supportingTextMinimumHeight</div>
-<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>        outlinedLabelHorizontalPadding: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.outlinedLabelHorizontalPadding</div>
-<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>        disabledContentOpacity: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.disabledContentOpacity</div>
-<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span>        leadingSlotMinimumSize: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.iconTargetSize</div>
-<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span>        trailingSlotMinimumSize: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.iconTargetSize</div>
-<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span>        inputCenterY: control._inputCenterY</div>
-<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>        inputBaselineY: control.baselineOffset</div>
-<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>        alignInputDecorationsToBaseline: true</div>
-<div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span>        leadingReservation: control._leadingBaseReservation</div>
-<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span>        trailingReservation: control._trailingBaseReservation</div>
-<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span>        inputLeftPadding: control.leftPadding</div>
-<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span>        inputRightPadding: control.rightPadding</div>
-<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span>        labelLeadingPosition: control._leadingBaseReservation</div>
-<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>        labelTrailingPosition: control._trailingBaseReservation</div>
-<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>        fullShapeValue: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.shape.cornerValueFull</div>
-<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>        labelText: control.label</div>
-<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>        placeholderText: control.placeholderText</div>
-<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>        inputText: control.text</div>
-<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span>        prefixText: control.prefixText</div>
-<div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span>        suffixText: control.suffixText</div>
-<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>        supportingText: control.supportingText</div>
-<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>        errorText: control.errorText</div>
-<div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span>        containerColor: control._filledField</div>
-<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>                        ? control.enabled</div>
-<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>                          ? control.MD.Style.surfaceContainerHighestColor</div>
-<div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span>                          : MD.<a class="code hl_class" href="classColor.html">Color</a>.transparent(</div>
-<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>                                control.MD.Style.onSurfaceColor,</div>
-<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>                                MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.filledDisabledContainerOpacity)</div>
-<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>                        : <span class="stringliteral">&quot;transparent&quot;</span></div>
-<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>        outlineColor: control.enabled</div>
-<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>                      ? control._indicatorColor</div>
-<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>                      : MD.<a class="code hl_class" href="classColor.html">Color</a>.transparent(</div>
-<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>                            control.MD.Style.onSurfaceColor,</div>
-<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>                            MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.outlinedDisabledOutlineOpacity)</div>
-<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>        indicatorColor: control._indicatorColor</div>
-<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span>        labelColor: control._labelColor</div>
-<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>        inputDecorationColor: control.enabled</div>
-<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>                              ? control.MD.Style.onSurfaceVariantColor</div>
-<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>                              : control.MD.Style.onSurfaceColor</div>
-<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span>        supportingColor: control._supportingColor</div>
-<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>        notchColor: control.MD.Style.surfaceColor</div>
-<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span>        containerShape: control._filledField</div>
-<div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span>                        ? MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.filledContainerShape</div>
-<div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span>                        : MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.outlinedContainerShape</div>
-<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>        outlineWidth: control._outlinedField</div>
-<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>                      ? !control.enabled</div>
-<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>                        ? MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.outlinedDisabledOutlineWidth</div>
-<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>                        : control._fieldActive</div>
-<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>                          ? MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.outlinedFocusOutlineWidth</div>
-<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>                          : control.hovered</div>
-<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>                            ? MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.outlinedHoverOutlineWidth</div>
-<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>                            : MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.outlinedOutlineWidth</div>
-<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>                      : 0</div>
-<div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span>        activeIndicatorVisible: control._filledField</div>
-<div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span>        activeIndicatorHeight: !control.enabled</div>
-<div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>                               ? MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.filledDisabledActiveIndicatorHeight</div>
-<div class="line"><a id="l00309" name="l00309"></a><span class="lineno">  309</span>                               : control._fieldActive</div>
-<div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span>                                 ? MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.filledFocusActiveIndicatorHeight</div>
-<div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span>                                 : control.hovered</div>
-<div class="line"><a id="l00312" name="l00312"></a><span class="lineno">  312</span>                                   ? MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.filledHoverActiveIndicatorHeight</div>
-<div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span>                                   : MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.filledActiveIndicatorHeight</div>
-<div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span>        activeIndicatorOpacity: control.enabled</div>
-<div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span>                                ? 1</div>
-<div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>                                : MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.filledDisabledActiveIndicatorOpacity</div>
-<div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span>        fontFamily: control.MD.Style.plainFontFamily</div>
-<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>        bodyLargeTypeScale: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.typescale.bodyLarge</div>
-<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span>        bodySmallTypeScale: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.typescale.bodySmall</div>
-<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>        supportingWrapMode: Text.Wrap</div>
-<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>        supportingElide: Text.ElideNone</div>
-<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span>        effectsDuration: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.motion.animation.expressiveFastEffects.duration</div>
-<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span>        slowEffectsDuration: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.motion.animation.expressiveSlowEffects.duration</div>
-<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span>        spatialDuration: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.motion.animation.expressiveFastSpatial.duration</div>
-<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span>        effectsCurve: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.motion.animation.expressiveFastEffects.bezierCurve</div>
-<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span>        slowEffectsCurve: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.motion.animation.expressiveSlowEffects.bezierCurve</div>
-<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span>        spatialCurve: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.motion.animation.expressiveFastSpatial.bezierCurve</div>
-<div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span>        leading: control.leading</div>
-<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span>        trailing: control.trailing</div>
-<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span>    }</div>
-<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>}</div>
+<div class="line"><a id="l00228" name="l00228"></a><span class="lineno">  228</span>    P.FieldDecoration {</div>
+<div class="line"><a id="l00229" name="l00229"></a><span class="lineno">  229</span>        id: decoration</div>
+<div class="line"><a id="l00230" name="l00230"></a><span class="lineno">  230</span>        objectName: <span class="stringliteral">&quot;textFieldDecoration&quot;</span></div>
+<div class="line"><a id="l00231" name="l00231"></a><span class="lineno">  231</span>        anchors.fill: parent</div>
+<div class="line"><a id="l00232" name="l00232"></a><span class="lineno">  232</span> </div>
+<div class="line"><a id="l00233" name="l00233"></a><span class="lineno">  233</span>        containerObjectName: <span class="stringliteral">&quot;textFieldContainer&quot;</span></div>
+<div class="line"><a id="l00234" name="l00234"></a><span class="lineno">  234</span>        activeIndicatorObjectName: <span class="stringliteral">&quot;textFieldActiveIndicator&quot;</span></div>
+<div class="line"><a id="l00235" name="l00235"></a><span class="lineno">  235</span>        labelNotchObjectName: <span class="stringliteral">&quot;textFieldLabelNotch&quot;</span></div>
+<div class="line"><a id="l00236" name="l00236"></a><span class="lineno">  236</span>        labelObjectName: <span class="stringliteral">&quot;textFieldLabel&quot;</span></div>
+<div class="line"><a id="l00237" name="l00237"></a><span class="lineno">  237</span>        placeholderObjectName: <span class="stringliteral">&quot;textFieldPlaceholder&quot;</span></div>
+<div class="line"><a id="l00238" name="l00238"></a><span class="lineno">  238</span>        prefixObjectName: <span class="stringliteral">&quot;textFieldPrefix&quot;</span></div>
+<div class="line"><a id="l00239" name="l00239"></a><span class="lineno">  239</span>        suffixObjectName: <span class="stringliteral">&quot;textFieldSuffix&quot;</span></div>
+<div class="line"><a id="l00240" name="l00240"></a><span class="lineno">  240</span>        leadingSlotObjectName: <span class="stringliteral">&quot;textFieldLeadingSlot&quot;</span></div>
+<div class="line"><a id="l00241" name="l00241"></a><span class="lineno">  241</span>        trailingSlotObjectName: <span class="stringliteral">&quot;textFieldTrailingSlot&quot;</span></div>
+<div class="line"><a id="l00242" name="l00242"></a><span class="lineno">  242</span>        supportingObjectName: <span class="stringliteral">&quot;textFieldSupportingText&quot;</span></div>
+<div class="line"><a id="l00243" name="l00243"></a><span class="lineno">  243</span>        errorObjectName: <span class="stringliteral">&quot;textFieldErrorText&quot;</span></div>
+<div class="line"><a id="l00244" name="l00244"></a><span class="lineno">  244</span>        mirrored: control.mirrored</div>
+<div class="line"><a id="l00245" name="l00245"></a><span class="lineno">  245</span>        outlined: control._outlinedField</div>
+<div class="line"><a id="l00246" name="l00246"></a><span class="lineno">  246</span>        fieldFocused: control.activeFocus</div>
+<div class="line"><a id="l00247" name="l00247"></a><span class="lineno">  247</span>        fieldEnabled: control.enabled</div>
+<div class="line"><a id="l00248" name="l00248"></a><span class="lineno">  248</span>        error: control.error</div>
+<div class="line"><a id="l00249" name="l00249"></a><span class="lineno">  249</span>        containerTransitionsEnabled: true</div>
+<div class="line"><a id="l00250" name="l00250"></a><span class="lineno">  250</span>        labelTransitionsEnabled: true</div>
+<div class="line"><a id="l00251" name="l00251"></a><span class="lineno">  251</span>        indicatorTransitionsEnabled: control.enabled</div>
+<div class="line"><a id="l00252" name="l00252"></a><span class="lineno">  252</span>        applySlotDisabledOpacity: true</div>
+<div class="line"><a id="l00253" name="l00253"></a><span class="lineno">  253</span>        backgroundImplicitWidth: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.minimumWidth</div>
+<div class="line"><a id="l00254" name="l00254"></a><span class="lineno">  254</span>        containerHeight: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.containerHeight</div>
+<div class="line"><a id="l00255" name="l00255"></a><span class="lineno">  255</span>        horizontalPadding: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.horizontalPadding</div>
+<div class="line"><a id="l00256" name="l00256"></a><span class="lineno">  256</span>        contentVerticalPadding: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.contentVerticalPadding</div>
+<div class="line"><a id="l00257" name="l00257"></a><span class="lineno">  257</span>        supportingTextTopSpace: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.supportingTextTopSpace</div>
+<div class="line"><a id="l00258" name="l00258"></a><span class="lineno">  258</span>        supportingTextMinimumHeight: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.supportingTextMinimumHeight</div>
+<div class="line"><a id="l00259" name="l00259"></a><span class="lineno">  259</span>        outlinedLabelHorizontalPadding: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.outlinedLabelHorizontalPadding</div>
+<div class="line"><a id="l00260" name="l00260"></a><span class="lineno">  260</span>        disabledContentOpacity: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.disabledContentOpacity</div>
+<div class="line"><a id="l00261" name="l00261"></a><span class="lineno">  261</span>        leadingSlotMinimumSize: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.iconTargetSize</div>
+<div class="line"><a id="l00262" name="l00262"></a><span class="lineno">  262</span>        trailingSlotMinimumSize: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.iconTargetSize</div>
+<div class="line"><a id="l00263" name="l00263"></a><span class="lineno">  263</span>        inputCenterY: control._inputCenterY</div>
+<div class="line"><a id="l00264" name="l00264"></a><span class="lineno">  264</span>        <span class="comment">// Not baselineOffset: TextInput does not always update it for</span></div>
+<div class="line"><a id="l00265" name="l00265"></a><span class="lineno">  265</span>        <span class="comment">// vertical alignment</span></div>
+<div class="line"><a id="l00266" name="l00266"></a><span class="lineno">  266</span>        inputBaselineY: control.cursorRectangle.y + inputFontMetrics.ascent</div>
+<div class="line"><a id="l00267" name="l00267"></a><span class="lineno">  267</span>        alignInputDecorationsToBaseline: true</div>
+<div class="line"><a id="l00268" name="l00268"></a><span class="lineno">  268</span>        leadingReservation: control._leadingBaseReservation</div>
+<div class="line"><a id="l00269" name="l00269"></a><span class="lineno">  269</span>        trailingReservation: control._trailingBaseReservation</div>
+<div class="line"><a id="l00270" name="l00270"></a><span class="lineno">  270</span>        inputLeftPadding: control.leftPadding</div>
+<div class="line"><a id="l00271" name="l00271"></a><span class="lineno">  271</span>        inputRightPadding: control.rightPadding</div>
+<div class="line"><a id="l00272" name="l00272"></a><span class="lineno">  272</span>        labelLeadingPosition: control._leadingBaseReservation</div>
+<div class="line"><a id="l00273" name="l00273"></a><span class="lineno">  273</span>        labelTrailingPosition: control._trailingBaseReservation</div>
+<div class="line"><a id="l00274" name="l00274"></a><span class="lineno">  274</span>        fullShapeValue: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.shape.cornerValueFull</div>
+<div class="line"><a id="l00275" name="l00275"></a><span class="lineno">  275</span>        labelText: control.label</div>
+<div class="line"><a id="l00276" name="l00276"></a><span class="lineno">  276</span>        placeholderText: control.placeholderText</div>
+<div class="line"><a id="l00277" name="l00277"></a><span class="lineno">  277</span>        inputText: control.text</div>
+<div class="line"><a id="l00278" name="l00278"></a><span class="lineno">  278</span>        prefixText: control.prefixText</div>
+<div class="line"><a id="l00279" name="l00279"></a><span class="lineno">  279</span>        suffixText: control.suffixText</div>
+<div class="line"><a id="l00280" name="l00280"></a><span class="lineno">  280</span>        supportingText: control.supportingText</div>
+<div class="line"><a id="l00281" name="l00281"></a><span class="lineno">  281</span>        errorText: control.errorText</div>
+<div class="line"><a id="l00282" name="l00282"></a><span class="lineno">  282</span>        containerColor: control._filledField</div>
+<div class="line"><a id="l00283" name="l00283"></a><span class="lineno">  283</span>                        ? control.enabled</div>
+<div class="line"><a id="l00284" name="l00284"></a><span class="lineno">  284</span>                          ? control.MD.Style.surfaceContainerHighestColor</div>
+<div class="line"><a id="l00285" name="l00285"></a><span class="lineno">  285</span>                          : MD.<a class="code hl_class" href="classColor.html">Color</a>.transparent(</div>
+<div class="line"><a id="l00286" name="l00286"></a><span class="lineno">  286</span>                                control.MD.Style.onSurfaceColor,</div>
+<div class="line"><a id="l00287" name="l00287"></a><span class="lineno">  287</span>                                MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.filledDisabledContainerOpacity)</div>
+<div class="line"><a id="l00288" name="l00288"></a><span class="lineno">  288</span>                        : <span class="stringliteral">&quot;transparent&quot;</span></div>
+<div class="line"><a id="l00289" name="l00289"></a><span class="lineno">  289</span>        outlineColor: control.enabled</div>
+<div class="line"><a id="l00290" name="l00290"></a><span class="lineno">  290</span>                      ? control._indicatorColor</div>
+<div class="line"><a id="l00291" name="l00291"></a><span class="lineno">  291</span>                      : MD.<a class="code hl_class" href="classColor.html">Color</a>.transparent(</div>
+<div class="line"><a id="l00292" name="l00292"></a><span class="lineno">  292</span>                            control.MD.Style.onSurfaceColor,</div>
+<div class="line"><a id="l00293" name="l00293"></a><span class="lineno">  293</span>                            MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.outlinedDisabledOutlineOpacity)</div>
+<div class="line"><a id="l00294" name="l00294"></a><span class="lineno">  294</span>        indicatorColor: control._indicatorColor</div>
+<div class="line"><a id="l00295" name="l00295"></a><span class="lineno">  295</span>        labelColor: control._labelColor</div>
+<div class="line"><a id="l00296" name="l00296"></a><span class="lineno">  296</span>        inputDecorationColor: control.enabled</div>
+<div class="line"><a id="l00297" name="l00297"></a><span class="lineno">  297</span>                              ? control.MD.Style.onSurfaceVariantColor</div>
+<div class="line"><a id="l00298" name="l00298"></a><span class="lineno">  298</span>                              : control.MD.Style.onSurfaceColor</div>
+<div class="line"><a id="l00299" name="l00299"></a><span class="lineno">  299</span>        supportingColor: control._supportingColor</div>
+<div class="line"><a id="l00300" name="l00300"></a><span class="lineno">  300</span>        notchColor: control.MD.Style.surfaceColor</div>
+<div class="line"><a id="l00301" name="l00301"></a><span class="lineno">  301</span>        containerShape: control._filledField</div>
+<div class="line"><a id="l00302" name="l00302"></a><span class="lineno">  302</span>                        ? MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.filledContainerShape</div>
+<div class="line"><a id="l00303" name="l00303"></a><span class="lineno">  303</span>                        : MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.outlinedContainerShape</div>
+<div class="line"><a id="l00304" name="l00304"></a><span class="lineno">  304</span>        outlineWidth: control._outlinedField</div>
+<div class="line"><a id="l00305" name="l00305"></a><span class="lineno">  305</span>                      ? !control.enabled</div>
+<div class="line"><a id="l00306" name="l00306"></a><span class="lineno">  306</span>                        ? MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.outlinedDisabledOutlineWidth</div>
+<div class="line"><a id="l00307" name="l00307"></a><span class="lineno">  307</span>                        : control._fieldActive</div>
+<div class="line"><a id="l00308" name="l00308"></a><span class="lineno">  308</span>                          ? MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.outlinedFocusOutlineWidth</div>
+<div class="line"><a id="l00309" name="l00309"></a><span class="lineno">  309</span>                          : control.hovered</div>
+<div class="line"><a id="l00310" name="l00310"></a><span class="lineno">  310</span>                            ? MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.outlinedHoverOutlineWidth</div>
+<div class="line"><a id="l00311" name="l00311"></a><span class="lineno">  311</span>                            : MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.outlinedOutlineWidth</div>
+<div class="line"><a id="l00312" name="l00312"></a><span class="lineno">  312</span>                      : 0</div>
+<div class="line"><a id="l00313" name="l00313"></a><span class="lineno">  313</span>        activeIndicatorVisible: control._filledField</div>
+<div class="line"><a id="l00314" name="l00314"></a><span class="lineno">  314</span>        activeIndicatorHeight: !control.enabled</div>
+<div class="line"><a id="l00315" name="l00315"></a><span class="lineno">  315</span>                               ? MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.filledDisabledActiveIndicatorHeight</div>
+<div class="line"><a id="l00316" name="l00316"></a><span class="lineno">  316</span>                               : control._fieldActive</div>
+<div class="line"><a id="l00317" name="l00317"></a><span class="lineno">  317</span>                                 ? MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.filledFocusActiveIndicatorHeight</div>
+<div class="line"><a id="l00318" name="l00318"></a><span class="lineno">  318</span>                                 : control.hovered</div>
+<div class="line"><a id="l00319" name="l00319"></a><span class="lineno">  319</span>                                   ? MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.filledHoverActiveIndicatorHeight</div>
+<div class="line"><a id="l00320" name="l00320"></a><span class="lineno">  320</span>                                   : MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.filledActiveIndicatorHeight</div>
+<div class="line"><a id="l00321" name="l00321"></a><span class="lineno">  321</span>        activeIndicatorOpacity: control.enabled</div>
+<div class="line"><a id="l00322" name="l00322"></a><span class="lineno">  322</span>                                ? 1</div>
+<div class="line"><a id="l00323" name="l00323"></a><span class="lineno">  323</span>                                : MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.textField.filledDisabledActiveIndicatorOpacity</div>
+<div class="line"><a id="l00324" name="l00324"></a><span class="lineno">  324</span>        fontFamily: control.MD.Style.plainFontFamily</div>
+<div class="line"><a id="l00325" name="l00325"></a><span class="lineno">  325</span>        bodyLargeTypeScale: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.typescale.bodyLarge</div>
+<div class="line"><a id="l00326" name="l00326"></a><span class="lineno">  326</span>        bodySmallTypeScale: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.typescale.bodySmall</div>
+<div class="line"><a id="l00327" name="l00327"></a><span class="lineno">  327</span>        supportingWrapMode: Text.Wrap</div>
+<div class="line"><a id="l00328" name="l00328"></a><span class="lineno">  328</span>        supportingElide: Text.ElideNone</div>
+<div class="line"><a id="l00329" name="l00329"></a><span class="lineno">  329</span>        effectsDuration: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.motion.animation.expressiveFastEffects.duration</div>
+<div class="line"><a id="l00330" name="l00330"></a><span class="lineno">  330</span>        slowEffectsDuration: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.motion.animation.expressiveSlowEffects.duration</div>
+<div class="line"><a id="l00331" name="l00331"></a><span class="lineno">  331</span>        spatialDuration: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.motion.animation.expressiveFastSpatial.duration</div>
+<div class="line"><a id="l00332" name="l00332"></a><span class="lineno">  332</span>        effectsCurve: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.motion.animation.expressiveFastEffects.bezierCurve</div>
+<div class="line"><a id="l00333" name="l00333"></a><span class="lineno">  333</span>        slowEffectsCurve: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.motion.animation.expressiveSlowEffects.bezierCurve</div>
+<div class="line"><a id="l00334" name="l00334"></a><span class="lineno">  334</span>        spatialCurve: MD.<a class="code hl_class" href="classFluid_1_1Tokens.html">Tokens</a>.motion.animation.expressiveFastSpatial.bezierCurve</div>
+<div class="line"><a id="l00335" name="l00335"></a><span class="lineno">  335</span>        leading: control.leading</div>
+<div class="line"><a id="l00336" name="l00336"></a><span class="lineno">  336</span>        trailing: control.trailing</div>
+<div class="line"><a id="l00337" name="l00337"></a><span class="lineno">  337</span>    }</div>
+<div class="line"><a id="l00338" name="l00338"></a><span class="lineno">  338</span>}</div>
 <div class="ttc" id="aclassColor_html"><div class="ttname"><a href="classColor.html">Color</a></div><div class="ttdoc">Utility functions for colors.</div><div class="ttdef"><b>Definition</b> <a href="color_8h_source.html#l00015">color.h:16</a></div></div>
 <div class="ttc" id="aclassFluid_1_1Tokens_html"><div class="ttname"><a href="classFluid_1_1Tokens.html">Fluid::Tokens</a></div><div class="ttdoc">Material Design 3 design tokens.</div><div class="ttdef"><b>Definition</b> <a href="tokens_8h_source.html#l00071">tokens.h:72</a></div></div>
 </div><!-- fragment --></div><!-- contents -->
